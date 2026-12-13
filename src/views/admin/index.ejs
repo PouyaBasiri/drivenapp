@@ -1,0 +1,22 @@
+<% layout = 'layouts/main' %>
+<div class="container mx-auto px-4 py-8">
+  <h1 class="text-3xl font-bold mb-8">Admin Panel</h1>
+  <div class="bg-white shadow rounded-lg p-6">
+    <p class="text-gray-600">Welcome, <strong><%= user.name %></strong>!</p>
+    <p class="text-gray-500 mt-2">Your role: <span class="text-red-600 font-medium"><%= user.role %></span></p>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+      <a href="/admin/users" class="bg-gray-50 p-4 rounded-lg border border-gray-200 hover:border-indigo-300">
+        <h3 class="font-semibold">User Management</h3>
+        <p class="text-sm text-gray-500 mt-1">Manage all platform users</p>
+      </a>
+      <a href="/admin/skills" class="bg-gray-50 p-4 rounded-lg border border-gray-200 hover:border-indigo-300">
+        <h3 class="font-semibold">Skill Management</h3>
+        <p class="text-sm text-gray-500 mt-1">Approve and manage skills</p>
+      </a>
+      <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+        <h3 class="font-semibold">Analytics</h3>
+        <p class="text-sm text-gray-500 mt-1">Coming soon</p>
+      </div>
+    </div>
+  </div>
+</div>
